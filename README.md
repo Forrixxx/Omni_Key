@@ -4,7 +4,7 @@ I’ve already put out Ashes 2063 playlist (https://www.youtube.com/playlist?lis
 
 Honestly, this key mod only really makes sense for HUDs where you can't see your keys like my Simplest HUD (https://www.moddb.com/games/doom-ii/addons/simplest-hud-a-truly-flexible-interface-for-doom-engine-games), but you can run it with almost anything. Checking your cards/skulls through the inventory feels super smooth, highly recommend giving it a shot!
 
-Here is a mod showcase video on my YouTube channel: www.youtube.com/embed/a9B9kNBnZWM
+Here is a mod showcase video on my YouTube channel: https://www.youtube.com/watch?v=a9B9kNBnZWM
 
 This mod displays all collected keys in the inventory, in addition to showing them as small icons on the HUD. That's all!
 
