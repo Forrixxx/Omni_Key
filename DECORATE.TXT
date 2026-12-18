@@ -1,0 +1,877 @@
+// ==========================================
+// MADE BY FORRIXXX
+// ==========================================
+
+ACTOR CustomInventoryKey : CustomInventory
+{
+    Inventory.MaxAmount 1
+    Inventory.InterHubAmount 0
+    +INVBAR
+    +INVENTORY.UNDROPPABLE
+}
+
+// ==========================================
+// DOOM KEYS
+// ==========================================
+
+ACTOR InvBlueCard : CustomInventoryKey 15001
+{
+    Game Doom
+    Inventory.Icon "BKEYA0"
+    States
+    {
+    Spawn:
+        BKEY AB 10
+        Loop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("BlueCard", 1)
+        Stop
+    Use:
+		TNT1 A 0 A_GiveInventory("InvBlueCard", 1)
+		Stop
+    }
+}
+
+ACTOR InvYellowCard : CustomInventoryKey 15002
+{
+    Game Doom
+    Inventory.Icon "YKEYA0"
+    States
+    {
+    Spawn:
+        YKEY AB 10
+        Loop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("YellowCard", 1)
+        Stop
+    Use:
+		TNT1 A 0 A_GiveInventory("InvYellowCard", 1)
+		Stop
+    }
+}
+
+ACTOR InvRedCard : CustomInventoryKey 15003
+{
+    Game Doom
+    Inventory.Icon "RKEYA0"
+    States
+    {
+    Spawn:
+        RKEY AB 10
+        Loop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("RedCard", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvRedCard", 1)
+		Stop
+    }
+}
+
+ACTOR InvBlueSkull : CustomInventoryKey 15004
+{
+    Game Doom
+    Inventory.Icon "BSKUA0"
+    States
+    {
+    Spawn:
+        BSKU AB 10
+        Loop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("BlueSkull", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvBlueSkull", 1)
+		Stop
+    }
+}
+
+ACTOR InvYellowSkull : CustomInventoryKey 15005
+{
+    Game Doom
+    Inventory.Icon "YSKUA0"
+    States
+    {
+    Spawn:
+        YSKU AB 10
+        Loop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("YellowSkull", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvYellowSkull", 1)
+		Stop
+    }
+}
+
+ACTOR InvRedSkull : CustomInventoryKey 15006
+{
+    Game Doom
+    Inventory.Icon "RSKUA0"
+    States
+    {
+    Spawn:
+        RSKU AB 10
+        Loop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("RedSkull", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvRedSkull", 1)
+		Stop
+    }
+}
+
+// ==========================================
+// HERETIC KEYS
+// ==========================================
+
+ACTOR InvKeyGreen : CustomInventoryKey 15011
+{
+    Game Heretic
+    Inventory.Icon "AKYYI0"
+    States
+    {
+    Spawn:
+		AKYY AB 10
+        Loop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("KeyGreen", 1)
+        Stop
+	Use:
+        TNT1 A 0 A_GiveInventory("InvKeyGreen", 1)
+		Stop
+    }
+}
+
+ACTOR InvKeyYellow : CustomInventoryKey 15012
+{
+    Game Heretic
+    Inventory.Icon "CKYYA0"
+    States
+    {
+    Spawn:
+		CKYY AB 10
+        Loop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("KeyYellow", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvKeyYellow", 1)
+		Stop
+    }
+}
+
+ACTOR InvKeyBlue : CustomInventoryKey 15013
+{
+    Game Heretic
+    Inventory.Icon "BKYYI0"
+    States
+    {
+    Spawn:
+		BKYY AB 10
+        Loop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("KeyBlue", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvKeyBlue", 1)
+		Stop
+    }
+}
+
+// ==========================================
+// HEXEN KEYS
+// ==========================================
+
+ACTOR InvKeySteel : CustomInventoryKey 15021
+{
+    Game Hexen
+    Inventory.Icon "KEY1A0"
+    States
+    {
+    Spawn:
+        KEY1 A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("KeySteel", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvKeySteel", 1)
+        Stop
+    }
+}
+
+ACTOR InvKeyCave : CustomInventoryKey 15022
+{
+    Game Hexen
+    Inventory.Icon "KEY2A0"
+    States
+    {
+    Spawn:
+        KEY2 A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("KeyCave", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvKeyCave", 1)
+        Stop
+    }
+}
+
+ACTOR InvKeyAxe : CustomInventoryKey 15023
+{
+    Game Hexen
+    Inventory.Icon "KEY3A0"
+    States
+    {
+    Spawn:
+        KEY3 A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("KeyAxe", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvKeyAxe", 1)
+        Stop
+    }
+}
+
+ACTOR InvKeyFire : CustomInventoryKey 15024
+{
+    Game Hexen
+    Inventory.Icon "KEY4A0"
+    States
+    {
+    Spawn:
+        KEY4 A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("KeyFire", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvKeyFire", 1)
+        Stop
+    }
+}
+
+ACTOR InvKeyEmerald : CustomInventoryKey 15025
+{
+    Game Hexen
+    Inventory.Icon "KEY5A0"
+    States
+    {
+    Spawn:
+        KEY5 A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("KeyEmerald", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvKeyEmerald", 1)
+        Stop
+    }
+}
+
+ACTOR InvKeyDungeon : CustomInventoryKey 15026
+{
+    Game Hexen
+    Inventory.Icon "KEY6A0"
+    States
+    {
+    Spawn:
+        KEY6 A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("KeyDungeon", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvKeyDungeon", 1)
+        Stop
+    }
+}
+
+ACTOR InvKeySilver : CustomInventoryKey 15027
+{
+    Game Hexen
+    Inventory.Icon "KEY7A0"
+    States
+    {
+    Spawn:
+        KEY7 A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("KeySilver", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvKeySilver", 1)
+        Stop
+    }
+}
+
+ACTOR InvKeyRusted : CustomInventoryKey 15028
+{
+    Game Hexen
+    Inventory.Icon "KEY8A0"
+    States
+    {
+    Spawn:
+        KEY8 A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("KeyRusted", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvKeyRusted", 1)
+        Stop
+    }
+}
+
+ACTOR InvKeyHorn : CustomInventoryKey 15029
+{
+    Game Hexen
+    Inventory.Icon "KEY9A0"
+    States
+    {
+    Spawn:
+        KEY9 A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("KeyHorn", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvKeyHorn", 1)
+        Stop
+    }
+}
+
+ACTOR InvKeySwamp : CustomInventoryKey 15030
+{
+    Game Hexen
+    Inventory.Icon "KEYAA0"
+    States
+    {
+    Spawn:
+		KEYA A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("KeySwamp", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvKeySwamp", 1)
+        Stop
+    }
+}
+
+ACTOR InvKeyCastle : CustomInventoryKey 15031
+{
+    Game Hexen
+    Inventory.Icon "KEYBA0"
+    States
+    {
+    Spawn:
+		KEYB A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("KeyCastle", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvKeyCastle", 1)
+        Stop
+    }
+}
+
+// ==========================================
+// STRIFE KEYS
+// ==========================================
+
+ACTOR InvBaseKey : CustomInventoryKey 15041
+{
+    Game Strife
+    Inventory.Icon "I_FUSL"
+    States
+    {
+    Spawn:
+		FUSL A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("BaseKey", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvBaseKey", 1)
+        Stop
+    }
+}
+
+ACTOR InvBlueCrystalKey : CustomInventoryKey 15042
+{
+    Game Strife
+    Inventory.Icon "I_BCRY"
+    States
+    {
+    Spawn:
+        BCRY A -1 Bright
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("BlueCrystalKey", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvBlueCrystalKey", 1)
+        Stop
+    }
+}
+
+ACTOR InvBrassKey : CustomInventoryKey 15043
+{
+    Game Strife
+    Inventory.Icon "I_KY3B"
+    States
+    {
+    Spawn:
+        KY3B A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("BrassKey", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvBrassKey", 1)
+        Stop
+    }
+}
+
+ACTOR InvCatacombKey : CustomInventoryKey 15045
+{
+    Game Strife
+    Inventory.Icon "I_TUNL"
+    States
+    {
+    Spawn:
+		TUNL A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("CatacombKey", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvCatacombKey", 1)
+        Stop
+    }
+}
+
+ACTOR InvChapelKey : CustomInventoryKey 15046
+{
+    Game Strife
+    Inventory.Icon "I_CHAP"
+    States
+    {
+    Spawn:
+		CHAP A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("ChapelKey", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvChapelKey", 1)
+        Stop
+    }
+}
+
+ACTOR InvCoreKey : CustomInventoryKey 15047
+{
+    Game Strife
+    Inventory.Icon "I_GOID"
+    States
+    {
+    Spawn:
+		GOID A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("CoreKey", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvCoreKey", 1)
+        Stop
+    }
+}
+
+ACTOR InvFactoryKey : CustomInventoryKey 15048
+{
+    Game Strife
+    Inventory.Icon "I_PROC"
+    States
+    {
+    Spawn:
+		PROC A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("FactoryKey", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvFactoryKey", 1)
+        Stop
+    }
+}
+
+ACTOR InvGoldKey : CustomInventoryKey 15049
+{
+    Game Strife
+    Inventory.Icon "I_KY1G"
+    States
+    {
+    Spawn:
+        KY1G A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("GoldKey", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvGoldKey", 1)
+        Stop
+    }
+}
+
+ACTOR InvGovsKey : CustomInventoryKey 15050
+{
+    Game Strife
+    Inventory.Icon "I_REBL"
+    States
+    {
+    Spawn:
+        REBL A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("GovsKey", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvGovsKey", 1)
+        Stop
+    }
+}
+
+ACTOR InvIDBadge : CustomInventoryKey 15051
+{
+    Game Strife
+    Inventory.Icon "I_CRD1"
+    States
+    {
+    Spawn:
+        CRD1 A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("IDBadge", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvIDBadge", 1)
+        Stop
+    }
+}
+
+ACTOR InvIDCard : CustomInventoryKey 15052
+{
+    Game Strife
+    Inventory.Icon "I_CRD2"
+    States
+    {
+    Spawn:
+        CRD2 A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("IDCard", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvIDCard", 1)
+        Stop
+    }
+}
+
+ACTOR InvMaulerKey : CustomInventoryKey 15053
+{
+    Game Strife
+    Inventory.Icon "I_BLTK"
+    States
+    {
+    Spawn:
+        BLTK A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("MaulerKey", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvMaulerKey", 1)
+        Stop
+    }
+}
+
+ACTOR InvMilitaryID : CustomInventoryKey 15054
+{
+    Game Strife
+    Inventory.Icon "I_GYID"
+    States
+    {
+    Spawn:
+        GYID A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("MilitaryID", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvMilitaryID", 1)
+        Stop
+    }
+}
+
+ACTOR InvMineKey : CustomInventoryKey 15055
+{
+    Game Strife
+    Inventory.Icon "I_MINE"
+    States
+    {
+    Spawn:
+        MINE A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("MineKey", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvMineKey", 1)
+        Stop
+    }
+}
+
+ACTOR InvNewKey5 : CustomInventoryKey 15056
+{
+    Game Strife
+    Inventory.Icon "I_BLTK"
+    States
+    {
+    Spawn:
+        BLTK A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("NewKey5", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvNewKey5", 1)
+        Stop
+    }
+}
+
+ACTOR InvOracleKey : CustomInventoryKey 15057
+{
+    Game Strife
+    Inventory.Icon "I_ORAC"
+    States
+    {
+    Spawn:
+        ORAC A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("OracleKey", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvOracleKey", 1)
+        Stop
+    }
+}
+
+ACTOR InvOrderKey : CustomInventoryKey 15058
+{
+    Game Strife
+    Inventory.Icon "I_FUBR"
+    States
+    {
+    Spawn:
+        FUBR A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("OrderKey", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvOrderKey", 1)
+        Stop
+    }
+}
+
+ACTOR InvPasscard : CustomInventoryKey 15059
+{
+    Game Strife
+    Inventory.Icon "I_TPAS"
+    States
+    {
+    Spawn:
+        TPAS A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("Passcard", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvPasscard", 1)
+        Stop
+    }
+}
+
+ACTOR InvPower1Key : CustomInventoryKey 15060
+{
+    Game Strife
+    Inventory.Icon "I_PWR1"
+    States
+    {
+    Spawn:
+        PWR1 A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("Power1Key", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvPower1Key", 1)
+        Stop
+    }
+}
+
+ACTOR InvPower2Key : CustomInventoryKey 15061
+{
+    Game Strife
+    Inventory.Icon "I_PWR2"
+    States
+    {
+    Spawn:
+        PWR2 A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("Power2Key", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvPower2Key", 1)
+        Stop
+    }
+}
+
+ACTOR InvPower3Key : CustomInventoryKey 15062
+{
+    Game Strife
+    Inventory.Icon "I_PWR3"
+    States
+    {
+    Spawn:
+        PWR3 A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("Power3Key", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvPower3Key", 1)
+        Stop
+    }
+}
+
+ACTOR InvPrisonKey : CustomInventoryKey 15063
+{
+    Game Strife
+    Inventory.Icon "I_PRIS"
+    States
+    {
+    Spawn:
+        PRIS A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("PrisonKey", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvPrisonKey", 1)
+        Stop
+    }
+}
+
+ACTOR InvRedCrystalKey : CustomInventoryKey 15064
+{
+    Game Strife
+    Inventory.Icon "I_RCRY"
+    States
+    {
+    Spawn:
+        RCRY A -1 Bright
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("RedCrystalKey", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvRedCrystalKey", 1)
+        Stop
+    }
+}
+
+ACTOR InvSecurityKey : CustomInventoryKey 15065
+{
+    Game Strife
+    Inventory.Icon "I_SECK"
+    States
+    {
+    Spawn:
+        SECK A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("SecurityKey", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvSecurityKey", 1)
+        Stop
+    }
+}
+
+ACTOR InvSeveredHand : CustomInventoryKey 15066
+{
+    Game Strife
+    Inventory.Icon "I_HAND"
+    States
+    {
+    Spawn:
+        HAND A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("SeveredHand", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvSeveredHand", 1)
+        Stop
+    }
+}
+
+ACTOR InvSilverKey : CustomInventoryKey 15067
+{
+    Game Strife
+    Inventory.Icon "I_KY2S"
+    States
+    {
+    Spawn:
+        KY2S A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("SilverKey", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvSilverKey", 1)
+        Stop
+    }
+}
+
+ACTOR InvWarehouseKey : CustomInventoryKey 15068
+{
+    Game Strife
+    Inventory.Icon "I_WARE"
+    States
+    {
+    Spawn:
+        WARE A -1
+        Stop
+    Pickup:
+        TNT1 A 0 A_GiveInventory("WarehouseKey", 1)
+        Stop
+    Use:
+        TNT1 A 0 A_GiveInventory("InvWarehouseKey", 1)
+        Stop
+    }
+}
+
+// ==========================================
+// MADE BY FORRIXXX
+// ==========================================

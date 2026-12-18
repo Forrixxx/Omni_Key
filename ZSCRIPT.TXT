@@ -1,0 +1,135 @@
+// ==========================================
+// MADE BY FORRIXXX
+// ==========================================
+
+version "4.0"
+
+class KeySpawnerHandler : EventHandler
+{
+    override void WorldLoaded(WorldEvent e)
+    {
+        ThinkerIterator it = ThinkerIterator.Create("Actor");
+        Actor mo;
+
+        while ((mo = Actor(it.Next())))
+        {
+            if (!mo || mo.bDestroyed) continue;
+
+            string name = mo.GetClassName();
+            Actor newKey = null;
+
+            // DOOM
+            if (name == "RedCard") 
+                newKey = mo.Spawn("InvRedCard", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "BlueCard") 
+                newKey = mo.Spawn("InvBlueCard", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "YellowCard") 
+                newKey = mo.Spawn("InvYellowCard", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "RedSkull") 
+                newKey = mo.Spawn("InvRedSkull", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "BlueSkull") 
+                newKey = mo.Spawn("InvBlueSkull", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "YellowSkull") 
+                newKey = mo.Spawn("InvYellowSkull", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+
+            // HERETIC
+            else if (name == "KeyGreen") 
+                newKey = mo.Spawn("InvKeyGreen", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "KeyYellow") 
+                newKey = mo.Spawn("InvKeyYellow", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "KeyBlue") 
+                newKey = mo.Spawn("InvKeyBlue", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+
+            // HEXEN
+            else if (name == "KeySteel")
+                newKey = mo.Spawn("InvKeySteel", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "KeyCave")
+                newKey = mo.Spawn("InvKeyCave", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "KeyAxe")
+                newKey = mo.Spawn("InvKeyAxe", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "KeyFire")
+                newKey = mo.Spawn("InvKeyFire", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "KeyEmerald")
+                newKey = mo.Spawn("InvKeyEmerald", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "KeyDungeon")
+                newKey = mo.Spawn("InvKeyDungeon", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "KeySilver")
+                newKey = mo.Spawn("InvKeySilver", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "KeyRusted")
+                newKey = mo.Spawn("InvKeyRusted", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "KeyHorn")
+                newKey = mo.Spawn("InvKeyHorn", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "KeySwamp")
+                newKey = mo.Spawn("InvKeySwamp", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "KeyCastle")
+                newKey = mo.Spawn("InvKeyCastle", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+
+            // STRIFE
+            else if (name == "BaseKey")
+                newKey = mo.Spawn("InvBaseKey", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "BlueCrystalKey")
+                newKey = mo.Spawn("InvBlueCrystalKey", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "BrassKey")
+                newKey = mo.Spawn("InvBrassKey", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "CatacombKey")
+                newKey = mo.Spawn("InvCatacombKey", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "ChapelKey")
+                newKey = mo.Spawn("InvChapelKey", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "CoreKey")
+                newKey = mo.Spawn("InvCoreKey", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "FactoryKey")
+                newKey = mo.Spawn("InvFactoryKey", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "GoldKey")
+                newKey = mo.Spawn("InvGoldKey", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "GovsKey")
+                newKey = mo.Spawn("InvGovsKey", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "IDBadge")
+                newKey = mo.Spawn("InvIDBadge", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "IDCard")
+                newKey = mo.Spawn("InvIDCard", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "MaulerKey")
+                newKey = mo.Spawn("InvMaulerKey", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "MilitaryID")
+                newKey = mo.Spawn("InvMilitaryID", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "MineKey")
+                newKey = mo.Spawn("InvMineKey", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "NewKey5")
+                newKey = mo.Spawn("InvNewKey5", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "OracleKey")
+                newKey = mo.Spawn("InvOracleKey", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "OrderKey")
+                newKey = mo.Spawn("InvOrderKey", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "Passcard")
+                newKey = mo.Spawn("InvPasscard", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "Power1Key")
+                newKey = mo.Spawn("InvPower1Key", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "Power2Key")
+                newKey = mo.Spawn("InvPower2Key", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "Power3Key")
+                newKey = mo.Spawn("InvPower3Key", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));                    
+            else if (name == "PrisonKey")
+                newKey = mo.Spawn("InvPrisonKey", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "RedCrystalKey")
+                newKey = mo.Spawn("InvRedCrystalKey", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));
+            else if (name == "SecurityKey")
+                newKey = mo.Spawn("InvSecurityKey", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));        
+            else if (name == "SeveredHand")
+                newKey = mo.Spawn("InvSeveredHand", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));            
+            else if (name == "SilverKey")
+                newKey = mo.Spawn("InvSilverKey", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));            
+            else if (name == "WarehouseKey")
+                newKey = mo.Spawn("InvWarehouseKey", (mo.Pos.X, mo.Pos.Y, mo.Pos.Z));            
+            
+            if (newKey)
+            {
+                newKey.bAmbush = mo.bAmbush;
+                newKey.SpawnAngle = mo.SpawnAngle;
+                newKey.Angle = mo.Angle;
+            }
+        }
+     }
+}
+
+// ==========================================
+// MADE BY FORRIXXX
+// ==========================================
