@@ -8,7 +8,7 @@ Here is a mod showcase video on my YouTube channel: www.youtube.com/embed/a9B9kN
 
 This mod displays all collected keys in the inventory, in addition to showing them as small icons on the HUD. That's all!
 
-The mod was tested on UZDoom version 5.0.1, but it should also be supported on GZDoom versions 4.0 and newer. Please note that it uses ZScript.
+The mod was tested on UZDoom 5.0.1, but it should also be supported on GZDoom 4.0+. Please note that it uses ZScript.
 
 MODDERS:
 
