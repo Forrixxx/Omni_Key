@@ -12,6 +12,6 @@ The mod was tested on UZDoom 5.0.1, but it should also be supported on GZDoom 4.
 
 MODDERS:
 
-Feel free to include Omni Key in your projects, as long as I am given credit for it. You must include this text file in your mod.
+Feel free to include Omni Key in your projects, as long as I am given credit for it. You must include all files in your mod.
 
 You don't need to ask for my permission to embed Omni Key into your projects! Happy modding!
